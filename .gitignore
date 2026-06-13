@@ -1,0 +1,30 @@
+# Python virtual environment
+venv/
+automeet-backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+automeet-backend/.env
+
+# Node modules (frontend)
+node_modules/
+dist/
+build/
+.next/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
